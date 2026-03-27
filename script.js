@@ -10,13 +10,19 @@ function afficherBienvenue() {
   console.log("La page a chargé avec succès. Bonne formation !");
 }
 
-// Met à jour le texte XP, la barre de progression et vérifie le niveau
+// Met à jour le texte XP, la barre de progression et déclenche l'animation pop
 function mettreAJourAffichage() {
   // Empêche xp de dépasser XP_MAX
   if (xp > XP_MAX) xp = XP_MAX;
 
-  // Met à jour le compteur texte
-  document.getElementById("affichage-xp").textContent = "Mon XP : " + xp;
+  // Récupère l'élément du compteur
+  const el = document.getElementById("affichage-xp");
+  el.textContent = "Mon XP : " + xp;
+
+  // Relance l'animation pop à chaque gain d'XP
+  el.classList.remove("pop");
+  void el.offsetWidth; // force le navigateur à recalculer pour relancer l'animation
+  el.classList.add("pop");
 
   // Calcule le pourcentage de remplissage (entre 0 et 100)
   const pct = (xp / XP_MAX) * 100;
@@ -42,7 +48,7 @@ function afficherMessage(texte, type) {
   }, 1500);
 }
 
-// Vérifie si le joueur a atteint 100 XP (fond vert) ou 200 XP (victoire)
+// Vérifie si le joueur a atteint 200 XP (victoire)
 function verifierNiveau() {
   if (xp >= XP_MAX) {
     // Cache les deux boutons
@@ -51,11 +57,7 @@ function verifierNiveau() {
     // Affiche le message de félicitations géant
     document.getElementById("felicitations").classList.remove("hidden");
 
-    // Change le fond en vert fêtes
-    document.body.style.backgroundColor = "#bbf7d0";
     console.log("Victoire ! 200 XP atteints !");
-  } else if (xp > 100) {
-    document.body.style.backgroundColor = "#bbf7d0";
   }
 }
 
