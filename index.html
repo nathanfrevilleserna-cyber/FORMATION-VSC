@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma Formation IA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <span class="logo">Ma Formation IA</span>
+      <ul>
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#">Modules</a></li>
+        <li><a href="#">À propos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="barre-xp-container">
+    <div class="barre-xp-label">
+      <span>Progression XP</span>
+      <span id="barre-xp-pct">0 / 200 XP</span>
+    </div>
+    <div class="barre-xp-fond">
+      <div id="barre-xp-remplissage"></div>
+    </div>
+  </div>
+
+  <div id="felicitations" class="felicitations hidden">
+    🎉 Félicitations ! Tu as atteint 200 XP !<br>
+    <span>Tu passes au niveau supérieur !</span>
+  </div>
+
+  <main>
+    <section class="hero">
+      <h1>Bienvenue dans <span class="highlight">Ma Formation IA</span></h1>
+      <p>Apprenez l'intelligence artificielle à votre rythme, avec des ressources claires et accessibles.</p>
+      <a href="#" class="btn">Commencer</a>
+
+      <div class="xp-zone">
+        <p id="affichage-xp">Mon XP : 0</p>
+        <p id="message-jeu" class="message-jeu"></p>
+        <div class="boutons-jeu">
+          <button id="btn-xp">Gagner de l'XP</button>
+          <button id="btn-etudier">Étudier</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards">
+      <div class="card">
+        <div class="card-icon">01</div>
+        <h2>Fondamentaux</h2>
+        <p>Comprendre les bases de l'IA et du machine learning.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">02</div>
+        <h2>Pratique</h2>
+        <p>Exercices concrets et projets guidés pour progresser.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">03</div>
+        <h2>Avancé</h2>
+        <p>Deep learning, LLMs et applications modernes de l'IA.</p>
+      </div>
+    </section>
+    <section class="steps">
+      <h2>Mes étapes de formation</h2>
+      <ul>
+        <li class="done">Configuration de l'environnement <span>Fait ✅</span></li>
+        <li class="current">Création de ma première page <span>En cours ⏳</span></li>
+        <li class="upcoming">Maîtrise de JavaScript <span>À venir 🚀</span></li>
+      </ul>
+    </section>
+
+    <section class="about">
+      <h2>À propos de moi</h2>
+      <p>Je commence ma formation en intelligence artificielle aujourd'hui. C'est le début d'une nouvelle aventure dans l'univers de l'IA !</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Ma Formation IA</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
